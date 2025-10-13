@@ -9,39 +9,28 @@ class SpeedSelector {
     }
     
     void display() {
-        // Shadow
-        fill(0, 0, 0, 30);
-        noStroke();
-        rect(x + 2, y + 2, w, h, 8);
+        boolean hover = isMouseOver();
         
-        // Background
-        if (isMouseOver()) {
-            fill(90, 140, 220);
+        fill(0, 0, 0, 12);
+        noStroke();
+        rect(x + 3, y + 3, w, h, 10);
+        
+        if (hover) {
+        fill(50, 200, 180);
         } else {
-            fill(70, 120, 200);
+        fill(30, 170, 150);
         }
-            stroke(255, 200);
-            strokeWeight(2);
-            rect(x, y, w, h, 8);
-            
-            // Gradient overlay
-            fill(255, 255, 255, 30);
-            noStroke();
-            rect(x, y, w, h/2, 8, 8, 0, 0);
-            
-            // Speed icons
-            fill(255);
-            textAlign(CENTER, CENTER);
-            textSize(12);
-            
-            String speedText = "";
-            if (playSpeed == 1) speedText = "Speed: Slow";
-            else if (playSpeed == 2) speedText = "Speed: Medium";
-            else speedText = "Speed: Fast";
-            
-            text(speedText, x + w/2, y + h/2);
-        }   
-        boolean isMouseOver() {
-            return mouseX > x && mouseX < x + w && mouseY > y && mouseY < y + h;
-        }
+        noStroke();
+        rect(x, y, w, h, 10);
+        
+        fill(255);
+        textAlign(CENTER, CENTER);
+        textSize(14);
+        text("Speed: " + playSpeed + "x", x + w/2, y + h/2);
+    }
+    
+    boolean isMouseOver() {
+        return mouseX > x && mouseX < x + w && mouseY > y && mouseY < y + h;
+    }
 }
+

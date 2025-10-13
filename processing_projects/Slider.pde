@@ -20,12 +20,12 @@ class Slider {
         rect(x + 2, y + h/2 - 2, w, 8, 4);
         
         // Background track
-        fill(200, 210, 230);
+        fill(200, 230, 225);
         rect(x, y + h/2 - 4, w, 8, 4);
         
         // Progress track
         float handleX = map(value, minValue, maxValue, x, x + w);
-        fill(70, 120, 200);
+        fill(80, 220, 200);
         rect(x, y + h/2 - 4, handleX - x, 8, 4);
         
         // Handle shadow
@@ -34,9 +34,9 @@ class Slider {
         
         // Handle
         if (pressed || isMouseOver()) {
-        fill(90, 140, 220);
+        fill(30, 170, 150);
         } else {
-        fill(70, 120, 200);
+        fill(80, 220, 200);
         }
         stroke(255);
         strokeWeight(3);

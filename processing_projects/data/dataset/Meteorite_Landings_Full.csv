@@ -45421,3 +45421,295 @@ Northwest Africa 7858,57423,Valid,H4,459,Found,2013,0,0,"(0.0, 0.0)"
 Northwest Africa 7861,57425,Valid,L5,611,Found,2013,0,0,"(0.0, 0.0)"
 Northwest Africa 7862,57426,Valid,L4/5,317,Found,2013,0,0,"(0.0, 0.0)"
 Northwest Africa 7863,57427,Valid,LL5,1000,Found,2013,0,0,"(0.0, 0.0)"
+Northwest Africa 7701,57150,Valid,CK6,55,Found,2101,0,0,"(0.0, 0.0)"
+Northwest Africa 5815,50693,Valid,L5,256.8,Found,,0,0,"(0.0, 0.0)"
+Cacilandia,5191,Valid,H6,,Found,,,,
+Apache Junction,54566,Valid,"Iron, IIIAB",25000,Found,,33.45,-111.51667,"(33.45, -111.51667)"
+Asarco Mexicana,2344,Valid,"Iron, IIIAB",,Found,,,,
+Aus,4902,Valid,L,30.2,Found,,-26.66667,16.25,"(-26.66667, 16.25)"
+Benares (b),5012,Valid,Iron,,Found,,25.33333,83,"(25.33333, 83.0)"
+California,5199,Valid,"Iron, IAB-sLL",,Found,,,,
+Camp Wood,51830,Valid,"Iron, IIIAB",148000,Found,,29.7725,-99.875,"(29.7725, -99.875)"
+Cochabamba,5389,Valid,CM2,85,Found,,,,
+Cook,5420,Valid,Unknown,,Found,,,,
+Czestochowa Rakow I,5501,Valid,Iron,,Found,,50.8,19.11667,"(50.8, 19.11667)"
+Czestochowa Rakow II,5502,Valid,Iron,,Found,,50.8,19.11667,"(50.8, 19.11667)"
+Dhofar 1073,6880,Valid,CV3,2.72,Found,,19.33302,54.78217,"(19.33302, 54.78217)"
+Dhofar 1738,56476,Valid,L5,853,Found,,19.32694,54.90694,"(19.32694, 54.90694)"
+Dhofar 1739,56477,Valid,H4,130,Found,,19.17694,54.89417,"(19.17694, 54.89417)"
+Dhofar 1740,56478,Valid,L6,30.8,Found,,19.16417,54.88167,"(19.16417, 54.88167)"
+Dhofar 1741,56479,Valid,H5,66,Found,,19.10778,54.82167,"(19.10778, 54.82167)"
+Dhofar 1742,56480,Valid,H5,4.4,Found,,19.10889,54.82722,"(19.10889, 54.82722)"
+Dhofar 1743,56481,Valid,L4,84,Found,,19.06083,54.87944,"(19.06083, 54.87944)"
+Dhofar 1744,56482,Valid,H5,1414,Found,,19.14972,54.58583,"(19.14972, 54.58583)"
+Dhofar 1745,56483,Valid,H5,12.1,Found,,19.07833,54.50556,"(19.07833, 54.50556)"
+Dhofar 1746,56484,Valid,H5,19.2,Found,,19.05667,54.5125,"(19.05667, 54.5125)"
+Dhofar 1747,56485,Valid,H5,81,Found,,19.05556,54.50917,"(19.05556, 54.50917)"
+Dhofar 1748,56486,Valid,H5,34.4,Found,,19.07611,54.57556,"(19.07611, 54.57556)"
+Dhofar 1749,56487,Valid,H5,35.3,Found,,19.16083,54.75667,"(19.16083, 54.75667)"
+Dhofar 1750,56488,Valid,H5,123,Found,,19.18639,54.61472,"(19.18639, 54.61472)"
+Dhofar 1751,56489,Valid,H5,20.9,Found,,19.2025,54.5875,"(19.2025, 54.5875)"
+Dhofar 1752,56490,Valid,H5,88,Found,,19.23722,54.74583,"(19.23722, 54.74583)"
+Dhofar 910,7613,Valid,Lunar (anorth),142,Found,,19.33173,54.7789,"(19.33173, 54.7789)"
+Dhofar 911,7614,Valid,Lunar (anorth),194,Found,,19.33167,54.77667,"(19.33167, 54.77667)"
+Duan,7735,Valid,Iron,,Found,,23.9,108.1,"(23.9, 108.1)"
+El Chiflón,7796,Valid,Iron?,,Found,,-29.43333,-66.83333,"(-29.43333, -66.83333)"
+Elizabeth,56566,Valid,"Iron, IAB-ung",732,Found,,42.318,-90.221,"(42.318, -90.221)"
+Espiritu Santo,10053,Valid,"Iron, IIIAB",89,Found,,20,-102.18333,"(20.0, -102.18333)"
+Fengzhen,10087,Valid,"Iron, IIIAB",458,Found,,40.5,113,"(40.5, 113.0)"
+Fujian,10834,Valid,Iron,,Found,,26,119,"(26.0, 119.0)"
+Fuzzy Creek,10841,Valid,"Iron, IVA",2700,Found,,31.61111,-99.90417,"(31.61111, -99.90417)"
+Guixi,11446,Valid,"Iron, IIIAB",220000,Found,,28.28333,117.18333,"(28.28333, 117.18333)"
+Guizhou,11447,Valid,Iron,,Found,,25.4,107.5,"(25.4, 107.5)"
+Hammadah al Hamra 260,11743,Valid,L6,530,Found,,28.613,12.94717,"(28.613, 12.94717)"
+Havana,11857,Valid,"Iron, IAB complex",,Found,,40.33333,-90.05,"(40.33333, -90.05)"
+Huangling,11920,Valid,"Iron, IVA",,Found,,29.5,110,"(29.5, 110.0)"
+Hughes 002,11926,Valid,L6,1074,Found,,-30.56667,129.63333,"(-30.56667, 129.63333)"
+Hughes 003,11927,Valid,H5,3200,Found,,-30.23333,129.4,"(-30.23333, 129.4)"
+Idaho,11997,Valid,"Iron, IAB-MG",,Found,,,,
+Itapuranga,12057,Valid,"Iron, IAB-MG",628000,Found,,-15.58333,-50.15,"(-15.58333, -50.15)"
+Jiddat al Harasis 719,56433,Valid,L6,2144,Found,,19.66056,55.73472,"(19.66056, 55.73472)"
+Jiddat al Harasis 720,56434,Valid,H4,172,Found,,19.68611,55.68361,"(19.68611, 55.68361)"
+Jiddat al Harasis 721,56435,Valid,H5,859,Found,,19.68722,55.68306,"(19.68722, 55.68306)"
+Jiddat al Harasis 722,56436,Valid,H5,291,Found,,19.67417,55.63611,"(19.67417, 55.63611)"
+Jiddat al Harasis 723,56437,Valid,H4,1876,Found,,19.64056,55.57917,"(19.64056, 55.57917)"
+Jiddat al Harasis 724,56438,Valid,L6,14.2,Found,,19.63972,55.60444,"(19.63972, 55.60444)"
+Jiddat al Harasis 725,56440,Valid,L5,49,Found,,19.74806,55.75528,"(19.74806, 55.75528)"
+Jiddat al Harasis 726,56441,Valid,L6,507,Found,,19.69833,55.25472,"(19.69833, 55.25472)"
+Jiddat al Harasis 727,56442,Valid,L6,301,Found,,19.69889,55.755,"(19.69889, 55.755)"
+Jiddat al Harasis 728,56443,Valid,H4,69,Found,,19.68111,55.69806,"(19.68111, 55.69806)"
+Jiddat al Harasis 729,56444,Valid,L5,951,Found,,19.66278,55.56333,"(19.66278, 55.56333)"
+Jiddat al Harasis 730,56445,Valid,L4,1040,Found,,19.635,55.5825,"(19.635, 55.5825)"
+Jiddat al Harasis 731,56446,Valid,H4,72.3,Found,,19.56778,55.57056,"(19.56778, 55.57056)"
+Jiddat al Harasis 732,56447,Valid,L5,154,Found,,19.69611,56.22694,"(19.69611, 56.22694)"
+Jiddat al Harasis 733,56448,Valid,H6,1296,Found,,19.56056,56.21417,"(19.56056, 56.21417)"
+Jiddat al Harasis 734,56449,Valid,L4,371,Found,,19.18222,56.43056,"(19.18222, 56.43056)"
+Jiddat al Harasis 735,56450,Valid,H6,33.4,Found,,19.50583,56.30389,"(19.50583, 56.30389)"
+Jiddat al Harasis 736,56451,Valid,L4,24.7,Found,,19.82889,56.48278,"(19.82889, 56.48278)"
+Jiddat al Harasis 737,56452,Valid,L5,1137,Found,,19.7675,56.40333,"(19.7675, 56.40333)"
+Jiddat al Harasis 738,56453,Valid,H5,469,Found,,19.76806,56.39778,"(19.76806, 56.39778)"
+Jiddat al Harasis 739,56454,Valid,L4,587,Found,,19.83278,56.43583,"(19.83278, 56.43583)"
+Jiddat al Harasis 740,56455,Valid,L4,354,Found,,19.78917,56.48472,"(19.78917, 56.48472)"
+Jiddat al Harasis 741,56456,Valid,L4,31.6,Found,,19.81333,56.49028,"(19.81333, 56.49028)"
+Jiddat al Harasis 742,56457,Valid,L4,1144,Found,,19.82694,56.46972,"(19.82694, 56.46972)"
+Jiddat al Harasis 743,56458,Valid,L4,105,Found,,19.83028,56.48194,"(19.83028, 56.48194)"
+Jiddat al Harasis 744,56459,Valid,L4,17.3,Found,,19.845,56.45194,"(19.845, 56.45194)"
+Jiddat al Harasis 745,56460,Valid,L4,30.5,Found,,19.84528,56.46556,"(19.84528, 56.46556)"
+Jiddat al Harasis 746,56461,Valid,L4,22.9,Found,,19.84528,56.46556,"(19.84528, 56.46556)"
+Jiddat al Harasis 747,56462,Valid,L5,37.9,Found,,19.84972,56.43639,"(19.84972, 56.43639)"
+Jiddat al Harasis 748,56463,Valid,L5,18.8,Found,,19.84917,56.43833,"(19.84917, 56.43833)"
+Jiddat al Harasis 749,56464,Valid,L5,33,Found,,19.84806,56.44139,"(19.84806, 56.44139)"
+Jiddat al Harasis 750,56465,Valid,L5,269,Found,,19.82306,56.46556,"(19.82306, 56.46556)"
+Jiddat al Harasis 751,56466,Valid,L5,378,Found,,19.82889,56.44722,"(19.82889, 56.44722)"
+Jiddat al Harasis 752,56467,Valid,L5,174,Found,,19.82361,56.44056,"(19.82361, 56.44056)"
+Jiddat al Harasis 753,56468,Valid,L5,34.2,Found,,19.8475,56.45917,"(19.8475, 56.45917)"
+Jiddat al Harasis 754,56469,Valid,L5,51,Found,,19.84917,56.46056,"(19.84917, 56.46056)"
+Jiddat al Harasis 755,56470,Valid,L5,17.5,Found,,19.83528,56.46139,"(19.83528, 56.46139)"
+Jiddat al Harasis 756,56471,Valid,L5,74,Found,,19.85944,56.45389,"(19.85944, 56.45389)"
+Jiddat al Harasis 757,56472,Valid,LL5,178,Found,,19.72139,55.70944,"(19.72139, 55.70944)"
+Jiddat al Harasis 758,56473,Valid,L6,271,Found,,19.77472,55.6875,"(19.77472, 55.6875)"
+Jiddat al Harasis 759,56474,Valid,L5,347,Found,,19.71556,55.71917,"(19.71556, 55.71917)"
+Jiddat al Harasis 760,56475,Valid,H5,49,Found,,19.68194,55.59361,"(19.68194, 55.59361)"
+Jiddat al Harasis 761,56491,Valid,H5,1251,Found,,19.945,56.39194,"(19.945, 56.39194)"
+Jiddat al Harasis 762,56492,Valid,L5,46,Found,,19.84861,56.43611,"(19.84861, 56.43611)"
+Jiddat al Harasis 763,56493,Valid,L5,62,Found,,19.84389,56.44167,"(19.84389, 56.44167)"
+Jiddat al Harasis 764,56494,Valid,L5,1236,Found,,19.80639,56.48167,"(19.80639, 56.48167)"
+Jiddat al Harasis 765,56495,Valid,H4,45,Found,,19.80333,56.46917,"(19.80333, 56.46917)"
+Jiddat al Harasis 766,56496,Valid,L4,73,Found,,19.81222,56.49083,"(19.81222, 56.49083)"
+Jiddat al Harasis 767,56497,Valid,L4,91,Found,,19.81083,56.51083,"(19.81083, 56.51083)"
+Jiddat al Harasis 768,56498,Valid,L4,64,Found,,19.81111,56.51056,"(19.81111, 56.51056)"
+Jiddat al Harasis 769,56499,Valid,L4,36.5,Found,,19.81111,56.51139,"(19.81111, 56.51139)"
+Jiddat al Harasis 770,56500,Valid,L4,26,Found,,19.81222,56.49083,"(19.81222, 56.49083)"
+Jiddat al Harasis 771,56501,Valid,L4,40.3,Found,,19.81167,56.51194,"(19.81167, 56.51194)"
+Jiddat al Harasis 772,56502,Valid,H4,39.6,Found,,19.81194,56.51056,"(19.81194, 56.51056)"
+Jiddat al Harasis 773,56503,Valid,L4,19.32,Found,,19.81167,56.50972,"(19.81167, 56.50972)"
+Jiddat al Harasis 774,56504,Valid,L4,131,Found,,19.81111,56.42222,"(19.81111, 56.42222)"
+Jiddat al Harasis 775,56505,Valid,L4,17.9,Found,,19.81167,56.50917,"(19.81167, 56.50917)"
+Jiddat al Harasis 776,56506,Valid,L4,85,Found,,19.81639,56.49028,"(19.81639, 56.49028)"
+Jiddat al Harasis 777,56507,Valid,L4,130,Found,,19.82,56.445,"(19.82, 56.445)"
+Jiddat al Harasis 778,56508,Valid,L4,367,Found,,19.83028,56.4375,"(19.83028, 56.4375)"
+Jiddat al Harasis 779,56509,Valid,L4,57,Found,,19.84528,56.44389,"(19.84528, 56.44389)"
+Jiddat al Harasis 780,56510,Valid,L4,32.5,Found,,19.82361,56.44056,"(19.82361, 56.44056)"
+Jiddat al Harasis 781,56511,Valid,L4,169,Found,,19.7975,56.43361,"(19.7975, 56.43361)"
+Jiddat al Harasis 782,56512,Valid,L4,532,Found,,19.79778,56.54472,"(19.79778, 56.54472)"
+Jiddat al Harasis 783,56513,Valid,L4,553.5,Found,,19.84306,56.42056,"(19.84306, 56.42056)"
+Jiddat al Harasis 784,56514,Valid,H4,182,Found,,19.84333,56.42083,"(19.84333, 56.42083)"
+Jiddat al Harasis 785,56517,Valid,L6,36.7,Found,,19.99694,56.32667,"(19.99694, 56.32667)"
+Jiddat al Harasis 786,56518,Valid,L5,227,Found,,19.84139,55.88722,"(19.84139, 55.88722)"
+Jiddat al Harasis 787,56519,Valid,L6,6.8,Found,,19.81944,55.72139,"(19.81944, 55.72139)"
+Jiddat al Harasis 788,56520,Valid,H4,108,Found,,19.73361,55.71778,"(19.73361, 55.71778)"
+Jiddat al Harasis 789,56521,Valid,L6,227,Found,,19.70639,55.74222,"(19.70639, 55.74222)"
+Jiddat al Harasis 790,56522,Valid,L6,868,Found,,19.70444,55.73306,"(19.70444, 55.73306)"
+Jiddat al Harasis 791,56523,Valid,L6,1194,Found,,19.72861,55.70389,"(19.72861, 55.70389)"
+Jiddat al Harasis 792,56524,Valid,H6,353,Found,,19.81889,55.9325,"(19.81889, 55.9325)"
+Jiddat al Harasis 793,56525,Valid,L5,420,Found,,19.92944,55.95778,"(19.92944, 55.95778)"
+Jiddat al Harasis 794,56526,Valid,L5,387,Found,,19.96944,55.98778,"(19.96944, 55.98778)"
+Jiddat al Harasis 795,56527,Valid,L4,5.3,Found,,19.88361,55.89528,"(19.88361, 55.89528)"
+Jiddat al Harasis 796,56528,Valid,L5,22.8,Found,,19.80861,55.74861,"(19.80861, 55.74861)"
+Jiddat al Harasis 797,56530,Valid,L5,249,Found,,19.73306,55.57111,"(19.73306, 55.57111)"
+Jiddat Arkad 003,56529,Valid,L5,148,Found,,18.96889,56.42611,"(18.96889, 56.42611)"
+Kalahari 001,30730,Valid,H4/5,150,Found,,,,
+Kalahari 002,30731,Valid,H5,141,Found,,,,
+Kalahari 003,30732,Valid,H5/6,827,Found,,,,
+Kalahari 004,30733,Valid,H5,87,Found,,,,
+Kalahari 005,30734,Valid,H5,220,Found,,,,
+Kalahari 006,30735,Valid,H5,157,Found,,,,
+Kalahari 007,30736,Valid,H4,72,Found,,,,
+Karavannoe,56567,Valid,"Pallasite, PES",132000,Found,,57.78117,47.67967,"(57.78117, 47.67967)"
+Northwest Africa 050,17060,Valid,H5,1145,Found,,29.91667,-5.58333,"(29.91667, -5.58333)"
+Moshesh,16756,Valid,H,200000,Found,,-30.1,28.71667,"(-30.1, 28.71667)"
+Ness County (c),16948,Valid,OC,399,Found,,,,
+Northwest Africa 048,17058,Valid,LL6,851,Found,,,,
+Northwest Africa 051,17061,Valid,L4,330,Found,,29.91667,-5.58333,"(29.91667, -5.58333)"
+Northwest Africa 053,17063,Valid,R4,390,Found,,32.05,-3.03333,"(32.05, -3.03333)"
+Northwest Africa 054,17064,Valid,LL5,305,Found,,32.05,-3.03333,"(32.05, -3.03333)"
+Northwest Africa 055,17065,Valid,L4,42000,Found,,32.05,-3.03333,"(32.05, -3.03333)"
+Northwest Africa 056,17066,Valid,H5,436,Found,,27.16667,-9.5,"(27.16667, -9.5)"
+Northwest Africa 057,17067,Valid,H5,370,Found,,27.16667,-9.5,"(27.16667, -9.5)"
+Northwest Africa 058,17068,Valid,L6,1091,Found,,27.16667,-9.5,"(27.16667, -9.5)"
+Northwest Africa 059,17069,Valid,H3.9/4,27000,Found,,31.83333,-2.93333,"(31.83333, -2.93333)"
+Northwest Africa 1007,31995,Valid,L6,4420,Found,,0,0,"(0.0, 0.0)"
+Northwest Africa 1239,17190,Valid,Diogenite-pm,237,Found,,,,
+Northwest Africa 1611,32341,Valid,"Iron, IAB-MG",6000,Found,,0,0,"(0.0, 0.0)"
+Northwest Africa 1809,30782,Valid,LL6,214,Found,,,,
+Northwest Africa 1811,17491,Valid,LL6,300,Found,,,,
+Northwest Africa 1993,32826,Valid,H6,1670,Found,,,,
+Northwest Africa 2016,17608,Valid,H4,215,Found,,,,
+Northwest Africa 2036,17611,Valid,EL6,390,Found,,31.59167,-5.76667,"(31.59167, -5.76667)"
+Northwest Africa 2055,30844,Valid,H4,148,Found,,,,
+Northwest Africa 2056,30845,Valid,L4,1447,Found,,,,
+Northwest Africa 2057,30846,Valid,H4,958,Found,,,,
+Northwest Africa 2188,30900,Valid,H4,129,Found,,,,
+Northwest Africa 2193,30902,Valid,L6,785,Found,,,,
+Northwest Africa 2195,30903,Valid,LL3.6,152.5,Found,,,,
+Northwest Africa 2196,30904,Valid,CR2,141.7,Found,,,,
+Northwest Africa 2226,30908,Valid,Howardite,1004,Found,,,,
+Northwest Africa 2227,30909,Valid,Eucrite,302,Found,,,,
+Northwest Africa 2350,30968,Valid,H4,141.5,Found,,,,
+Northwest Africa 2514,31080,Valid,H4,6.6,Found,,,,
+Northwest Africa 2599,33120,Valid,LL5,234.5,Found,,0,0,"(0.0, 0.0)"
+Northwest Africa 2601,33122,Valid,L3,576,Found,,0,0,"(0.0, 0.0)"
+Northwest Africa 2612,33133,Valid,H5,1109,Found,,0,0,"(0.0, 0.0)"
+Northwest Africa 2615,33136,Valid,H6,202.8,Found,,0,0,"(0.0, 0.0)"
+Northwest Africa 2740,31146,Valid,L5,53822,Found,,,,
+Northwest Africa 2741,31147,Valid,LL5,1350,Found,,,,
+Northwest Africa 3172,31274,Valid,L,21029,Found,,,,
+Northwest Africa 4052,34324,Valid,L3-6,66,Found,,,,
+Northwest Africa 4053,34325,Valid,H5,610,Found,,,,
+Northwest Africa 4054,34326,Valid,H5,454,Found,,,,
+Northwest Africa 4055,34327,Valid,L6,196,Found,,,,
+Northwest Africa 4057,34329,Valid,L3,103.4,Found,,,,
+Northwest Africa 4058,34330,Valid,LL6,58,Found,,,,
+Northwest Africa 4060,34332,Valid,L6,292,Found,,,,
+Northwest Africa 4061,34333,Valid,H4/5,41.2,Found,,,,
+Northwest Africa 4063,34335,Valid,L6,132.4,Found,,,,
+Northwest Africa 4064,34336,Valid,H6,130.6,Found,,,,
+Northwest Africa 4065,34337,Valid,H5,146.4,Found,,,,
+Northwest Africa 4066,34338,Valid,H5,254,Found,,,,
+Northwest Africa 4067,34339,Valid,L5,335.4,Found,,,,
+Northwest Africa 4068,34340,Valid,H4/5,460,Found,,,,
+Northwest Africa 4069,34341,Valid,L6,506,Found,,,,
+Northwest Africa 4072,34344,Valid,L5,334.7,Found,,,,
+Northwest Africa 4073,34345,Valid,H6,242,Found,,,,
+Northwest Africa 4074,34346,Valid,H5/6,216,Found,,,,
+Northwest Africa 4076,34348,Valid,L6,143.1,Found,,,,
+Northwest Africa 4077,34349,Valid,H6,89.9,Found,,,,
+Northwest Africa 4078,34350,Valid,L5,53.1,Found,,,,
+Northwest Africa 4079,34351,Valid,L5,192,Found,,,,
+Northwest Africa 4080,34352,Valid,L6,99.1,Found,,,,
+Northwest Africa 4083,34355,Valid,L4,77.5,Found,,,,
+Northwest Africa 4084,34356,Valid,H3,70,Found,,,,
+Northwest Africa 4085,34357,Valid,L6,68.7,Found,,,,
+Northwest Africa 4087,34359,Valid,L6,57.8,Found,,,,
+Northwest Africa 4089,34361,Valid,H/L4/5,96.8,Found,,,,
+Northwest Africa 4090,34362,Valid,L6,776.3,Found,,,,
+Northwest Africa 4092,34364,Valid,L6,147.6,Found,,,,
+Northwest Africa 4094,34366,Valid,H4,143.5,Found,,,,
+Northwest Africa 4097,34369,Valid,H/L3,128.5,Found,,,,
+Northwest Africa 4098,34370,Valid,L4/5,1470,Found,,,,
+Northwest Africa 4101,34373,Valid,H4,261,Found,,,,
+Northwest Africa 4102,34374,Valid,L6,169,Found,,,,
+Northwest Africa 4103,34375,Valid,L3,112.8,Found,,,,
+Northwest Africa 4104,34376,Valid,H4,60,Found,,,,
+Northwest Africa 4107,34379,Valid,L6,53.1,Found,,,,
+Northwest Africa 4109,34381,Valid,L6,233,Found,,,,
+Northwest Africa 4110,34382,Valid,L6,309,Found,,,,
+Northwest Africa 4112,34384,Valid,L6,45,Found,,,,
+Northwest Africa 4113,34385,Valid,L4,78.4,Found,,,,
+Northwest Africa 4116,34388,Valid,H5/6,90.6,Found,,,,
+Northwest Africa 4117,34389,Valid,H3/4,70,Found,,,,
+Northwest Africa 4120,34392,Valid,L6,15200,Found,,,,
+Northwest Africa 4121,34393,Valid,L6,750,Found,,,,
+Northwest Africa 4124,34396,Valid,H6,81.8,Found,,,,
+Northwest Africa 4125,34397,Valid,L5/6,209,Found,,,,
+Northwest Africa 4127,34399,Valid,L6,54.4,Found,,,,
+Northwest Africa 4129,34401,Valid,H3,42.9,Found,,,,
+Northwest Africa 4135,34407,Valid,L6,91.1,Found,,,,
+Northwest Africa 4136,34408,Valid,L6,78.2,Found,,,,
+Northwest Africa 4137,34409,Valid,L6,121.1,Found,,,,
+Northwest Africa 4139,34411,Valid,H6,341,Found,,,,
+Northwest Africa 4140,34412,Valid,L6,139.1,Found,,,,
+Northwest Africa 4141,34413,Valid,L6,70.3,Found,,,,
+Northwest Africa 4142,34414,Valid,H4,63,Found,,,,
+Northwest Africa 4143,34415,Valid,L4,74.4,Found,,,,
+Northwest Africa 4145,34417,Valid,H4,122.3,Found,,,,
+Northwest Africa 4146,34418,Valid,L6,305.6,Found,,,,
+Northwest Africa 4150,34422,Valid,H/L6-melt rock,436.4,Found,,,,
+Northwest Africa 4152,34424,Valid,H/L6,91.7,Found,,,,
+Northwest Africa 4153,34425,Valid,H/L6,75.4,Found,,,,
+Northwest Africa 4154,34426,Valid,H/L6,132.5,Found,,,,
+Northwest Africa 4155,34427,Valid,H/L6,247,Found,,,,
+Northwest Africa 4156,34428,Valid,H/L6,165,Found,,,,
+Northwest Africa 4157,34429,Valid,L3,135,Found,,,,
+Northwest Africa 4158,34430,Valid,H5,77.7,Found,,,,
+Northwest Africa 4777,45702,Valid,H4,1396.6,Found,,,,
+Northwest Africa 4772,45697,Valid,L5,9.7,Found,,,,
+Northwest Africa 4773,45698,Valid,L5,249.8,Found,,,,
+Northwest Africa 4774,45699,Valid,LL6,9.1,Found,,,,
+Northwest Africa 4775,45700,Valid,LL5,22.7,Found,,,,
+Northwest Africa 4776,45701,Valid,LL6,25.3,Found,,,,
+Northwest Africa 4908,47088,Valid,Eucrite,464,Found,,0,0,"(0.0, 0.0)"
+Northwest Africa 5290,48960,Valid,L6,716,Found,,,,
+Northwest Africa 5291,48961,Valid,H5,230,Found,,,,
+Northwest Africa 5709,49391,Valid,L3,8.1,Found,,0,0,"(0.0, 0.0)"
+Northwest Africa 5710,49392,Valid,L5,344.3,Found,,0,0,"(0.0, 0.0)"
+Northwest Africa 5711,49393,Valid,L5,2140.2,Found,,0,0,"(0.0, 0.0)"
+Northwest Africa 5713,49395,Valid,L5,92.5,Found,,0,0,"(0.0, 0.0)"
+Northwest Africa 5714,49396,Valid,L5,106.3,Found,,0,0,"(0.0, 0.0)"
+Northwest Africa 5782,49462,Valid,Acapulcoite/lodranite,130,Found,,0,0,"(0.0, 0.0)"
+Northwest Africa 5789,49469,Valid,Martian (shergottite),49,Found,,0,0,"(0.0, 0.0)"
+Northwest Africa 5807,50685,Valid,H3,50,Found,,0,0,"(0.0, 0.0)"
+Northwest Africa 5808,50686,Valid,H3.15,730,Found,,0,0,"(0.0, 0.0)"
+Northwest Africa 5819,50697,Valid,L4,147,Found,,0,0,"(0.0, 0.0)"
+Northwest Africa 5828,50706,Valid,H5,2799,Found,,0,0,"(0.0, 0.0)"
+Northwest Africa 5838,50716,Valid,H6,1438.7,Found,,0,0,"(0.0, 0.0)"
+Northwest Africa 5844,50722,Valid,L5,1000,Found,,0,0,"(0.0, 0.0)"
+Northwest Africa 5845,50723,Valid,L5,3000,Found,,0,0,"(0.0, 0.0)"
+Northwest Africa 5852,50730,Valid,L6,293,Found,,0,0,"(0.0, 0.0)"
+Northwest Africa 5853,50731,Valid,L6,74.5,Found,,0,0,"(0.0, 0.0)"
+Northwest Africa 6514,52949,Valid,LL(L)3.1,3200,Found,,0,0,"(0.0, 0.0)"
+Northwest Africa 6704,53609,Valid,Achondrite-ung,8387,Found,,0,0,"(0.0, 0.0)"
+Northwest Africa 6853,54612,Valid,L~6,22.28,Found,,0,0,"(0.0, 0.0)"
+Northwest Africa 724,17806,Valid,LL3,1200,Found,,30.23333,-5.86667,"(30.23333, -5.86667)"
+Northwest Africa 725,17807,Valid,Acapulcoite,3824,Found,,30.6,-5.05,"(30.6, -5.05)"
+Northwest Africa 726,17808,Valid,H4,354,Found,,31.03333,-4,"(31.03333, -4.0)"
+Nova 008,45818,Valid,L6,4200,Found,,,,
+Nova 009,45819,Valid,H4,7300,Found,,,,
+Nuevo Mercurio (c),48690,Valid,H5-6,16.8,Found,,24.26,-102.14083,"(24.26, -102.14083)"
+Österplana 006,44806,Relict,Relict OC,,Found,,58.58333,13.43333,"(58.58333, 13.43333)"
+Ramlat as Sahmah 426,56439,Valid,H4,92,Found,,20.11306,56.3975,"(20.11306, 56.3975)"
+Ramlat as Sahmah 427,56515,Valid,H5,7.6,Found,,20.09889,56.40972,"(20.09889, 56.40972)"
+Ramlat as Sahmah 428,56516,Valid,L6,16247,Found,,20.10361,56.32694,"(20.10361, 56.32694)"
+Rio Bunge,22607,Valid,L,11,Found,,,,
+Río Cuarto 001,44799,Valid,Eucrite,62.7,Found,,-32.87167,-64.22333,"(-32.87167, -64.22333)"
+Sayh al Uhaymir 557,56432,Valid,H4,3,Found,,20.17417,56.51111,"(20.17417, 56.51111)"
+Sleeper Camp 005,23631,Valid,H5,129,Found,,-30.17367,126.29233,"(-30.17367, 126.29233)"
+Squaw Creek,23693,Valid,"Iron, IIAB",14500,Found,,32,-98,"(32.0, -98.0)"
+Uasara,55266,Valid,"Iron, IIAB",3140,Found,,0,0,"(0.0, 0.0)"
+Um-Hadid,24114,Valid,Mesosiderite,15400,Found,,21.695,50.59667,"(21.695, 50.59667)"
+Ur,24125,Valid,Iron,,Found,,30.9,46.01667,"(30.9, 46.01667)"
+Valencia,24147,Valid,H5,33500,Found,,39,-0.03333,"(39.0, -0.03333)"
+Villa Regina,53827,Valid,"Iron, IIIAB",5030,Found,,-39.1,-67.06667,"(-39.1, -67.06667)"
+Wietrzno-Bobrka,24259,Valid,Iron,376,Found,,49.41667,21.7,"(49.41667, 21.7)"
+Wiltshire,56143,Valid,H5,92750,Found,,51.14967,-1.81,"(51.14967, -1.81)"
+Zaragoza,48916,Valid,"Iron, IVA-an",162000,Found,,41.65,-0.86667,"(41.65, -0.86667)"
